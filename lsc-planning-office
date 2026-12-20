@@ -1,0 +1,27 @@
+# Biến môi trường & secrets (QUAN TRỌNG: không bao giờ commit)
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
+
+# Logs & cache
+*.log
+npm-debug.log*
+.cache/
+.turbo/
+
+# Supabase local
+supabase/.temp/
+supabase/.branches/
+
+# Hệ điều hành & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
